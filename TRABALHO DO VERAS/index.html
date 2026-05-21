@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora Quadrática</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrapper">
+
+  <header>
+    <span class="label">Matemática</span>
+    <h1>Função de <em>2º Grau</em></h1>
+    <p class="subtitle">f(x) = ax² + bx + c &nbsp;·&nbsp; Raízes, Vértice e Gráfico</p>
+  </header>
+
+
+  <div class="card">
+    <div class="card-title">Coeficientes</div>
+
+    <div class="equation-display" id="eqDisplay">
+      <span id="eqText">f(x) = ax² + bx + c</span>
+    </div>
+
+    <div class="inputs-row">
+      <div class="input-group">
+        <label><span>a</span> coeficiente</label>
+        <input type="number" id="inputA" class="a-input" placeholder="0" step="any">
+      </div>
+      <div class="input-group">
+        <label><span>b</span> coeficiente</label>
+        <input type="number" id="inputB" class="b-input" placeholder="0" step="any">
+      </div>
+      <div class="input-group">
+        <label><span>c</span> coeficiente</label>
+        <input type="number" id="inputC" class="c-input" placeholder="0" step="any">
+      </div>
+    </div>
+
+    <button class="btn-calc" onclick="calculate()">Calcular</button>
+    <div class="error-msg" id="errorMsg"></div>
+  </div>
+
+  <!-- Results Card -->
+  <div class="card" id="resultsCard">
+    <div class="card-title">Resultados</div>
+    <div id="resultsContent">
+      <div class="empty-state">
+        <div class="big-icon">∫</div>
+        <div>Insira os coeficientes e clique em calcular</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Graph Card -->
+  <div class="card">
+    <div class="card-title">Gráfico da Parábola</div>
+    <div class="graph-container">
+      <canvas id="graphCanvas" height="340"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
